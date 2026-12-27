@@ -1,0 +1,24 @@
+[submodule "lezer-fiz"]
+	path = lezer-fiz
+	url = https://github.com/formulavize/lezer-fiz.git
+[submodule "lang-fiz"]
+	path = lang-fiz
+	url = https://github.com/formulavize/lang-fiz.git
+[submodule "compiler-frontend-fiz"]
+	path = compiler-frontend-fiz
+	url = https://github.com/formulavize/compiler-frontend-fiz.git
+[submodule "renderer-api-formulavize"]
+	path = renderer-api-formulavize
+	url = https://github.com/formulavize/renderer-api-formulavize.git
+[submodule "renderer-cytoscape-formulavize"]
+	path = renderer-cytoscape-formulavize
+	url = https://github.com/formulavize/renderer-cytoscape-formulavize.git
+[submodule "renderer-minimal-formulavize"]
+	path = renderer-minimal-formulavize
+	url = https://github.com/formulavize/renderer-minimal-formulavize.git
+[submodule "editor-formulavize"]
+	path = editor-formulavize
+	url = https://github.com/formulavize/editor-formulavize.git
+[submodule "cli-formulavize"]
+	path = cli-formulavize
+	url = https://github.com/formulavize/cli-formulavize.git
